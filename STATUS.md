@@ -1,3 +1,7 @@
+---
+# Not part of the GitHub Pages site
+published: false
+---
 # Status: Festive Netball Tournament
 
 Where Festive Netball Tournament stands, for whichever Claude account picks it up next, and for Chris's
